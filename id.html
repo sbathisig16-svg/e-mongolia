@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Иргэний үнэмлэх</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<header class="top">
+  <h2>Иргэний үнэмлэх</h2>
+</header>
+
+<div class="card" style="margin:20px;">
+  <h3>Иргэний мэдээлэл</h3>
+
+  <input id="lastname" placeholder="Овог">
+  <input id="firstname" placeholder="Нэр">
+  <input id="regnum" placeholder="Регистрийн дугаар">
+  <input id="birth" type="date">
+
+  <button class="login-btn" onclick="saveID()">Хадгалах</button>
+</div>
+
+<div class="card" style="margin:20px;">
+  <h3>Хадгалагдсан мэдээлэл</h3>
+  <p id="result">Мэдээлэл алга</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

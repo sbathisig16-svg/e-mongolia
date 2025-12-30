@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(
+      circle at 20% 10%,
+      rgba(255,255,255,0.08),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 30%,
+      rgba(255,255,255,0.05),
+      transparent 45%
+    ),
+    linear-gradient(180deg, #0a1f44, #07162f);
+  min-height: 100vh;
+  color: white;
+}
+
+/* ================= PROFILE HEADER ================= */
+
+.profile-header {
+  padding: 20px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.4);
+  margin-right: 14px;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.info p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}
+
+.arrow {
+  margin-left: auto;
+  opacity: 0.6;
+}
+
+/* ================= SECTION ================= */
+
+.section {
+  margin: 16px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.35);
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.section-title button {
+  background: rgba(255,255,255,0.85);
+  color: #0a1f44;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* ================= ID CARD ================= */
+
+.id-card img {
+  width: 100%;
+  border-radius: 16px;
+  margin: 14px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+}
+
+.full-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ================= MENU ================= */
+
+.menu {
+  margin: 16px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 16px 30px rgba(0,0,0,0.35);
+}
+
+.menu-item i:first-child {
+  margin-right: 14px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.menu-item span {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* ================= BOTTOM NAV ================= */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(10,20,45,0.9);
+  backdrop-filter: blur(18px);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.bottom-nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  font-size: 12px;
+}
+
+.bottom-nav a.active {
+  color: white;
+}
+
+.bottom-nav i {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+/* ================= MOTION ================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate {
+  opacity: 0;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* delay classes */
+.delay-1 { animation-delay: 0.05s; }
+.delay-2 { animation-delay: 0.12s; }
+.delay-3 { animation-delay: 0.18s; }
+.delay-4 { animation-delay: 0.24s; }
+.delay-5 { animation-delay: 0.30s; }
+.delay-6 { animation-delay: 0.36s; }
+
+/* tap feedback (app feel) */
+.menu-item:active,
+.profile-card:active,
+.full-btn:active {
+  transform: scale(0.97);
+}
